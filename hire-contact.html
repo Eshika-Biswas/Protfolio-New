@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Eshika Biswas — Hire &amp; Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="media.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <meta name="theme-color" content="#071024">
+</head>
+<body>
+  <div id="header-mount"></div>
+
+  <main role="main">
+
+    <!-- HIRE -->
+    <section id="hire" class="section container reveal">
+      <div class="section-header">
+        <h3 class="section-eyebrow highlight-h3">Work With Me</h3>
+        <h2 class="section-title">Hire Me</h2>
+      </div>
+      <div class="hire-grid">
+        <div class="hire-card">
+          <p id="hire-intro"></p>
+          <ul class="hire-list" id="hire-bullets"></ul>
+          <div class="hire-actions" style="margin-top:1.2rem;">
+            <a class="btn btn-primary" href="#contact">Get in touch</a>
+            <a class="btn btn-outline" id="hire-email-btn" href="#">Email me</a>
+          </div>
+        </div>
+        <aside class="hire-aside">
+          <p><strong>Quick Links:</strong></p>
+          <ul class="hire-list" id="quick-links-mount"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container reveal">
+      <div class="section-header">
+        <h3 class="section-eyebrow highlight-h3">Get In Touch</h3>
+        <h2 class="section-title">Contact</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" placeholder="Your name">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" placeholder="your@email.com">
+          <label for="cf-msg">Message</label>
+          <textarea id="cf-msg" rows="5" placeholder="Your message..."></textarea>
+          <button class="btn btn-primary" id="cf-submit" style="width:100%;">Send via Email</button>
+          <p id="cf-note" style="font-size:.85rem;color:#64748b;margin-top:.5rem;"></p>
+        </div>
+        <div class="contact-card">
+          <h3 style="margin-bottom:1rem;">Contact Details</h3>
+          <p><i class="bi bi-envelope"></i> <a id="contact-email" href="#"></a></p>
+          <p style="margin-top:.6rem;"><i class="bi bi-telephone"></i> <span id="contact-phone"></span></p>
+          <p style="margin-top:.6rem;"><i class="bi bi-geo-alt"></i> <span id="contact-location"></span></p>
+          <div class="socials" id="contact-socials" style="margin-top:1.2rem;"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

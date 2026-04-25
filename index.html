@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Eshika Biswas — About</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="media.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <meta name="theme-color" content="#071024">
+</head>
+<body>
+  <!-- HEADER (injected by JS) -->
+  <div id="header-mount"></div>
+
+  <main role="main">
+    <section id="about" class="section hero">
+      <div class="container">
+        <div class="hero-grid reveal">
+          <div class="hero-content">
+            <p class="eyebrow" id="hero-eyebrow"></p>
+            <h1 class="hero-title" id="hero-name"></h1>
+            <p class="hero-sub" id="hero-tagline"></p>
+            <p class="hero-p" id="hero-desc"></p>
+            <p class="typed-line">I work on: <span id="typed-text" aria-live="polite"></span></p>
+            <div class="quick-links">
+              <a class="btn btn-outline" id="cv-btn" href="#" download>Download CV</a>
+              <a class="btn btn-primary" href="portfolio.html">See Portfolio</a>
+            </div>
+            <div class="socials" id="socials-mount"></div>
+          </div>
+          <div class="hero-media">
+            <div class="profile-frame">
+              <img id="profile-img" src="" alt="Eshika Biswas profile" class="profile-img">
+            </div>
+          </div>
+        </div>
+
+        <!-- About details -->
+        <div class="about-grid reveal" style="margin-top:2rem;">
+          <div class="about-details" style="grid-column:1/-1;">
+            <p id="about-p1"></p>
+            <p id="about-p2" style="margin-top:.7rem;"></p>
+            <p id="about-p3" style="margin-top:.7rem;"></p>
+            <ul class="bio-list" style="margin-top:1rem;">
+              <li><strong>Interests:</strong> <span id="about-interests"></span></li>
+              <li><strong>Teamwork:</strong> <span id="about-teamwork"></span></li>
+            </ul>
+            <div style="margin-top:1rem;">
+              <a class="btn btn-outline" href="hire-contact.html">Work with me</a>
+              <a class="btn btn-primary" href="hire-contact.html#contact">Contact</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

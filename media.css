@@ -1,0 +1,69 @@
+/* =========================
+   Responsive & Enhancements — media.css
+   ========================= */
+
+/* Center nav between brand and actions on desktop */
+.site-header .header-inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+.site-header .brand { justify-self: start; }
+#desktop-nav { justify-self: center; }
+.header-actions { justify-self: end; margin-left: 0; }
+
+/* Smooth underline for nav on desktop */
+@media (min-width: 993px) {
+  .nav-list a { position: relative; }
+  .nav-list a::after {
+    content: "";
+    position: absolute; left: 0; bottom: -6px;
+    height: 2px; width: 0; background: var(--accent);
+    transition: width .2s ease;
+  }
+  .nav-list a:hover::after,
+  .nav-list a.active::after,
+  .nav-list a[aria-current="page"]::after { width: 100%; }
+  .nav-list { gap: 2.2rem; }
+}
+
+/* Collapse to hamburger (moves CV to mobile menu) */
+@media screen and (max-width: 992px) {
+  #desktop-nav { display: none; }
+  .header-actions { display: none; }
+  .hamburger { display: inline-block; justify-self: end; }
+  .hamburger .bar {
+    display: block; width: 26px; height: 3px;
+    background: var(--ink); border-radius: 2px; margin: 4px 0;
+  }
+}
+
+/* Tablet */
+@media screen and (max-width: 900px) {
+  .hero-grid, .about-grid, .hire-grid, .contact-grid { grid-template-columns: 1fr; }
+  .profile-frame { width: 220px; }
+  .projects-grid.projects-3col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card-img { height: 180px; }
+  .project-media { height: 200px; }
+}
+
+/* Phones */
+@media screen and (max-width: 600px) {
+  .section-title { font-size: clamp(1.4rem, 4vw, 1.6rem); }
+  .hero-title { font-size: clamp(1.6rem, 5vw, 1.9rem); }
+  .projects-grid.projects-3col { grid-template-columns: 1fr; }
+  .project-media { height: 180px; }
+  .mobile-menu a { font-size: 1.05rem; padding: 14px 10px; }
+}
+
+/* Tiny phones */
+@media screen and (max-width: 380px) {
+  .brand { font-size: 1.2rem; }
+  .nav-list { gap: 1rem; }
+}
+
+/* Reduce animations for users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+}
